@@ -10,86 +10,14 @@ export const STUDIO_INFO = {
   established: "2018",
 };
 
-// 1. Home Page Full-Screen Hero Banner
+// Photo 1 on Home Page: Full-Screen Hero Banner
 export const HERO_IMAGE = "/images/hero.jpg";
 
-// 2. About Page Studio / Photographer Photo
-export const ABOUT_IMAGE = "/images/portrait-1.jpg";
+// Photo 2 on Home Page: Single Editorial Showcase Frame
+export const HOME_SIGNATURE_IMAGE = "/images/hero.jpg";
 
-// 3. Home Page "Selected Works" (4 Category Cover Cards)
-export const FEATURED_WORKS = [
-  {
-    title: "Timeless Weddings",
-    category: "Weddings",
-    image: "/images/wedding-1.jpg",
-  },
-  {
-    title: "Timeless Weddings",
-    category: "Weddings",
-    image: "/images/wedding-2.jpg",
-  },
-  
-    {
-        title: "Timeless Weddings",
-        category: "Weddings",
-        image: "/images/wedding-3.jpg",
-    },
-    {
-    title: "Timeless Weddings",
-    category: "Weddings",
-    image: "/images/wedding-4.jpg",
-  },
-  {
-    title: "Timeless Weddings",
-    category: "Weddings",
-    image: "/images/wedding-5.jpg",
-  },
-  {
-    title: "Timeless Weddings",
-    category: "Weddings",
-    image: "/images/wedding-6.jpg",
-  },
-  {
-    title: "Editorial Portraits",
-    category: "Portraits",
-    image: "/images/portrait-1.jpg",
-  },
-  {
-    title: "Celebrations & Events",
-    category: "Events",
-    image: "/images/event-1.jpg",
-  },
-  {
-    title: "Celebrations & Events",
-    category: "Events",
-    image: "/images/event-2.jpg",
-  },
-  {
-    title: "Celebrations & Events",
-    category: "Events",
-    image: "/images/event-3.jpg",
-  },
-  {
-    title: "Celebrations & Events",
-    category: "Events",
-    image: "/images/event-4.jpg",
-  },
-  {
-    title: "Celebrations & Events",
-    category: "Events",
-    image: "/images/event-5.jpg",
-  },
-  {
-    title: "Commercial & Product",
-    category: "Commercial",
-    image: "/images/commercial-1.jpg",
-  },
-  {
-    title: "Commercial & Product",
-    category: "Commercial",
-    image: "/images/commercial-2.jpg",
-  },
-];
+// About Page Studio / Photographer Photo
+export const ABOUT_IMAGE = "/images/profile-1.jpg";
 
 export type PhotoItem = {
   id: number;
@@ -98,7 +26,7 @@ export type PhotoItem = {
   category: "Weddings" | "Portraits" | "Events" | "Commercial";
 };
 
-// 4. Portfolio Page Gallery
+// Portfolio Page Gallery (All Studio Photos)
 export const PORTFOLIO_PHOTOS: PhotoItem[] = [
   {
     id: 1,

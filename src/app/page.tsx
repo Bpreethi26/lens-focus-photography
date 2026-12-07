@@ -1,5 +1,32 @@
 import Link from "next/link";
-import { STUDIO_INFO, HERO_IMAGE, FEATURED_WORKS } from "@/data/studioData";
+import {
+  STUDIO_INFO,
+  HERO_IMAGE,
+  HOME_SIGNATURE_IMAGE,
+} from "@/data/studioData";
+
+const PORTFOLIO_CATEGORIES = [
+  {
+    number: "01",
+    title: "Weddings & Pre-Weddings",
+    subtitle: "Candid storytelling, rituals & couple narratives",
+  },
+  {
+    number: "02",
+    title: "Editorial Portraits",
+    subtitle: "Studio lighting, maternity, family & individual sessions",
+  },
+  {
+    number: "03",
+    title: "Celebrations & Events",
+    subtitle: "Engagements, milestone birthdays & live gatherings",
+  },
+  {
+    number: "04",
+    title: "Commercial & Brand",
+    subtitle: "Product showcases, lookbooks & business campaigns",
+  },
+];
 
 const SERVICES_PREVIEW = [
   {
@@ -31,7 +58,7 @@ const SERVICES_PREVIEW = [
 export default function HomePage() {
   return (
     <div className="bg-[#070707] text-[#F5F5F0]">
-      {/* 1. Cinematic Full-Screen Hero */}
+      {/* 1. Photo #1: Full-Screen Hero Banner */}
       <section className="relative h-[92vh] min-h-[640px] flex items-center justify-center overflow-hidden">
         <img
           src={HERO_IMAGE}
@@ -94,58 +121,74 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. Curated Collections (4 Genres) */}
+      {/* 3. Photo #2: Single Signature Showcase + Clean Category Index */}
       <section className="max-w-7xl mx-auto px-6 lg:px-10 py-28">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-16 gap-6">
-          <div>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          {/* Left: Single Signature Frame */}
+          <div className="lg:col-span-5">
+            <div className="p-3 border border-white/15 bg-[#0C0C0C]">
+              <img
+                src={HOME_SIGNATURE_IMAGE}
+                alt="Lens Focus Signature Work"
+                className="w-full h-[520px] object-cover"
+              />
+            </div>
+            <div className="mt-4 flex items-center justify-between text-[11px] uppercase tracking-[0.25em] text-neutral-400">
+              <span>Signature Frame</span>
+              <Link
+                href="/portfolio"
+                className="text-[#C9A86A] hover:underline"
+              >
+                Open Gallery →
+              </Link>
+            </div>
+          </div>
+
+          {/* Right: Clean Typographic Genre Index (No Extra Photo Cards) */}
+          <div className="lg:col-span-7">
             <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.32em] mb-3">
-              Curated Galleries
+              Curated Archive
             </p>
-            <h2 className="text-4xl sm:text-5xl font-light">
+            <h2 className="text-4xl sm:text-5xl font-light mb-10">
               Selected Works
             </h2>
+
+            <div className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
+              {PORTFOLIO_CATEGORIES.map((item) => (
+                <Link
+                  key={item.number}
+                  href="/portfolio"
+                  className="group py-6 flex items-center justify-between gap-4 hover:pl-3 transition-all duration-300"
+                >
+                  <div className="flex items-baseline gap-5">
+                    <span className="text-xs font-mono text-[#C9A86A]">
+                      {item.number}
+                    </span>
+                    <div>
+                      <h3 className="font-editorial text-2xl sm:text-3xl text-white group-hover:text-[#C9A86A] transition">
+                        {item.title}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-neutral-400 font-light mt-1">
+                        {item.subtitle}
+                      </p>
+                    </div>
+                  </div>
+                  <span className="text-sm text-neutral-500 group-hover:text-[#C9A86A] transition">
+                    →
+                  </span>
+                </Link>
+              ))}
+            </div>
+
+            <div className="mt-10">
+              <Link
+                href="/portfolio"
+                className="inline-block px-9 py-4 border border-[#C9A86A] text-[#C9A86A] hover:bg-[#C9A86A] hover:text-black text-[11px] font-semibold uppercase tracking-[0.25em] transition duration-300"
+              >
+                Explore Full Portfolio
+              </Link>
+            </div>
           </div>
-          <Link
-            href="/portfolio"
-            className="text-[11px] uppercase tracking-[0.25em] text-[#C9A86A] hover:text-white border-b border-[#C9A86A]/40 pb-1 transition"
-          >
-            Explore Full Archive →
-          </Link>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {FEATURED_WORKS.map((item, idx) => (
-            <Link
-              key={item.category}
-              href="/portfolio"
-              className="group relative h-[460px] overflow-hidden bg-[#0D0D0D] border border-white/[0.08] hover:border-[#C9A86A]/50 transition duration-500"
-            >
-              <img
-                src={item.image}
-                alt={item.title}
-                className="w-full h-full object-cover transition duration-1000 ease-out group-hover:scale-110 opacity-80 group-hover:opacity-100"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/25 to-transparent" />
-
-              <div className="absolute top-5 left-5">
-                <span className="text-[10px] font-mono tracking-widest text-white/60 bg-black/50 backdrop-blur-md px-2.5 py-1 border border-white/10">
-                  0{idx + 1}
-                </span>
-              </div>
-
-              <div className="absolute bottom-0 left-0 right-0 p-6 transform transition duration-500 group-hover:-translate-y-1">
-                <span className="text-[10px] uppercase tracking-[0.28em] text-[#C9A86A]">
-                  {item.category}
-                </span>
-                <h3 className="font-editorial text-2xl font-normal text-white mt-1">
-                  {item.title}
-                </h3>
-                <p className="text-[11px] uppercase tracking-[0.2em] text-neutral-400 mt-3 opacity-0 group-hover:opacity-100 transition duration-500">
-                  View Series →
-                </p>
-              </div>
-            </Link>
-          ))}
         </div>
       </section>
 
