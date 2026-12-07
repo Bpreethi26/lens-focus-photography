@@ -11,7 +11,7 @@ export const STUDIO_INFO = {
 };
 
 // 1. Home Page Full-Screen Hero Banner
-export const HERO_IMAGE = "/images/wedding-1.jpg";
+export const HERO_IMAGE = "/images/hero.jpg";
 
 // 2. About Page Studio / Photographer Photo
 export const ABOUT_IMAGE = "/images/portrait-1.jpg";
@@ -24,6 +24,36 @@ export const FEATURED_WORKS = [
     image: "/images/wedding-1.jpg",
   },
   {
+    title: "Timeless Weddings",
+    category: "Weddings",
+    image: "/images/wedding-2.jpg",
+  },
+  {
+    title: "Timeless Weddings",
+    category: "Weddings",
+    image: "/images/wedding-2.jpg",
+  },
+    {
+        title: "Timeless Weddings",
+        category: "Weddings",
+        image: "/images/wedding-3.jpg",
+    },
+    {
+    title: "Timeless Weddings",
+    category: "Weddings",
+    image: "/images/wedding-4.jpg",
+  },
+  {
+    title: "Timeless Weddings",
+    category: "Weddings",
+    image: "/images/wedding-5.jpg",
+  },
+  {
+    title: "Timeless Weddings",
+    category: "Weddings",
+    image: "/images/wedding-6.jpg",
+  },
+  {
     title: "Editorial Portraits",
     category: "Portraits",
     image: "/images/portrait-1.jpg",
@@ -34,9 +64,34 @@ export const FEATURED_WORKS = [
     image: "/images/event-1.jpg",
   },
   {
+    title: "Celebrations & Events",
+    category: "Events",
+    image: "/images/event-2.jpg",
+  },
+  {
+    title: "Celebrations & Events",
+    category: "Events",
+    image: "/images/event-3.jpg",
+  },
+  {
+    title: "Celebrations & Events",
+    category: "Events",
+    image: "/images/event-4.jpg",
+  },
+  {
+    title: "Celebrations & Events",
+    category: "Events",
+    image: "/images/event-5.jpg",
+  },
+  {
     title: "Commercial & Product",
     category: "Commercial",
     image: "/images/commercial-1.jpg",
+  },
+  {
+    title: "Commercial & Product",
+    category: "Commercial",
+    image: "/images/commercial-2.jpg",
   },
 ];
 
