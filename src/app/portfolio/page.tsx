@@ -1,5 +1,6 @@
 import Link from "next/link";
 import GalleryGrid from "@/components/GalleryGrid";
+import VideoShowcase from "@/components/VideoShowcase";
 
 export default function PortfolioPage() {
   return (
@@ -13,11 +14,15 @@ export default function PortfolioPage() {
             Studio Portfolio
           </h1>
           <p className="text-neutral-400 text-sm sm:text-base font-light leading-relaxed">
-            A curated collection across weddings, portraits, celebrations, and brand commissions. Select any frame to inspect in full screen.
+            A curated collection of fine-art photography and cinematic films across weddings, portraits, celebrations, and brand commissions.
           </p>
         </div>
 
+        {/* Photography Gallery */}
         <GalleryGrid />
+
+        {/* Videography & Films Section */}
+        <VideoShowcase />
 
         <div className="mt-24 pt-16 border-t border-white/[0.08] text-center">
           <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.3em] mb-3">

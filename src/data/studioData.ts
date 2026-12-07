@@ -113,3 +113,49 @@ export const PORTFOLIO_PHOTOS: PhotoItem[] = [
     category: "Weddings",
   },
 ];
+
+export type VideoItem = {
+  id: number;
+  title: string;
+  category: "Wedding Films" | "Pre-Wedding" | "Events" | "Commercial";
+  duration: string;
+  // Paste a YouTube link (e.g. "https://youtu.be/xxxxx") OR a local file path (e.g. "/videos/reel-1.mp4")
+  videoUrl: string;
+  // Cover image shown before the visitor clicks Play (uses one of your existing images)
+  poster: string;
+};
+
+export const VIDEO_SAMPLES: VideoItem[] = [
+  {
+    id: 1,
+    title: "Cinematic Wedding Highlight Film",
+    category: "Wedding Films",
+    duration: "03:45",
+    videoUrl: "https://www.youtube.com/watch?v=LXb3EKWsInQ",
+    poster: "/images/wedding-1.jpg",
+  },
+  {
+    id: 2,
+    title: "Pre-Wedding Couple Story",
+    category: "Pre-Wedding",
+    duration: "02:15",
+    videoUrl: "https://www.youtube.com/watch?v=ysz5S6PUM-U",
+    poster: "/images/wedding-2.jpg",
+  },
+  {
+    id: 3,
+    title: "Celebration & Event Aftermovie",
+    category: "Events",
+    duration: "01:30",
+    videoUrl: "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    poster: "/images/event-1.jpg",
+  },
+  {
+    id: 4,
+    title: "Brand & Commercial Promo Reel",
+    category: "Commercial",
+    duration: "00:45",
+    videoUrl: "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+    poster: "/images/commercial-1.jpg",
+  },
+];
