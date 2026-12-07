@@ -28,11 +28,7 @@ export const FEATURED_WORKS = [
     category: "Weddings",
     image: "/images/wedding-2.jpg",
   },
-  {
-    title: "Timeless Weddings",
-    category: "Weddings",
-    image: "/images/wedding-2.jpg",
-  },
+  
     {
         title: "Timeless Weddings",
         category: "Weddings",
