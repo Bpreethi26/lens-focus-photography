@@ -13,20 +13,26 @@ const SHOWCASE_ITEMS = [
   },
   {
     number: "02",
+    title: "Cinematic Wedding Films",
+    subtitle: "4K highlight teasers, full-length films & aerial coverage",
+    preview: "/images/wedding-2.jpg",
+  },
+  {
+    number: "03",
     title: "Editorial Portraits",
     subtitle: "Sculpted studio lighting, maternity, family & individual sessions",
     preview: HOME_SIGNATURE_IMAGE,
   },
   {
-    number: "03",
+    number: "04",
     title: "Celebrations & Events",
     subtitle: "Engagements, milestone birthdays & live cultural gatherings",
     preview: "/images/event-1.jpg",
   },
   {
-    number: "04",
-    title: "Commercial & Brand",
-    subtitle: "Product showcases, lookbooks & visual campaigns",
+    number: "05",
+    title: "Commercial & Brand Media",
+    subtitle: "Product photography, promo films & social media reels",
     preview: "/images/commercial-1.jpg",
   },
 ];
@@ -40,7 +46,7 @@ export default function InteractiveShowcase() {
       {/* Left: Single Dynamic Showcase Frame */}
       <div className="lg:col-span-5">
         <div className="relative p-3 border border-white/15 bg-[#0B0B0B] group overflow-hidden">
-          <div className="relative h-[520px] w-full overflow-hidden bg-black">
+          <div className="relative h-[540px] w-full overflow-hidden bg-black">
             {SHOWCASE_ITEMS.map((item, idx) => (
               <img
                 key={item.number}
@@ -78,9 +84,9 @@ export default function InteractiveShowcase() {
       {/* Right: Interactive Typographic Index */}
       <div className="lg:col-span-7">
         <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.35em] mb-3">
-          Curated Archive
+          Photography & Cinema
         </p>
-        <h2 className="text-4xl sm:text-5xl font-light mb-10">
+        <h2 className="text-4xl sm:text-5xl font-light mb-8">
           Selected Works
         </h2>
 
@@ -92,7 +98,7 @@ export default function InteractiveShowcase() {
                 key={item.number}
                 href="/portfolio"
                 onMouseEnter={() => setActiveIndex(idx)}
-                className={`group py-6 flex items-center justify-between gap-4 transition-all duration-300 ${
+                className={`group py-5 flex items-center justify-between gap-4 transition-all duration-300 ${
                   isSelected ? "pl-4 bg-white/[0.02]" : "hover:pl-4"
                 }`}
               >

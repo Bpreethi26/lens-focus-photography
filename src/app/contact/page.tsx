@@ -4,13 +4,15 @@ import { useState, FormEvent } from "react";
 import { STUDIO_INFO } from "@/data/studioData";
 
 // Paste your Web3Forms Access Key inside the quotes below:
-const WEB3FORMS_ACCESS_KEY = "c6d7edad-b313-47cd-82ee-d3fa1266fa1b";
+const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
 
 export default function ContactPage() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
-  const [shootType, setShootType] = useState("Weddings & Pre-Weddings");
+  const [shootType, setShootType] = useState(
+    "Photography + Videography (Full Coverage)"
+  );
   const [eventDate, setEventDate] = useState("");
   const [location, setLocation] = useState("");
   const [message, setMessage] = useState("");
@@ -32,7 +34,7 @@ export default function ContactPage() {
         },
         body: JSON.stringify({
           access_key: WEB3FORMS_ACCESS_KEY,
-          subject: `New Shoot Inquiry: ${shootType} - ${name}`,
+          subject: `New Inquiry: ${shootType} - ${name}`,
           from_name: `${STUDIO_INFO.name} Website`,
           name,
           phone,
@@ -66,7 +68,7 @@ export default function ContactPage() {
     const text = `Hi ${STUDIO_INFO.name}! I would like to inquire about a shoot.
 Name: ${name || "Not provided"}
 Phone: ${phone || "Not provided"}
-Shoot Type: ${shootType}
+Service: ${shootType}
 Preferred Date: ${eventDate || "Flexible"}
 Location: ${location || "Not specified"}
 Details: ${message || "Looking for package details"}`;
@@ -75,7 +77,7 @@ Details: ${message || "Looking for package details"}`;
   };
 
   return (
-    <div className="bg-[#070707] text-[#F5F5F0] min-h-screen py-24">
+    <div className="bg-[#060606] text-[#F5F5F0] min-h-screen py-24">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="text-center max-w-2xl mx-auto mb-20">
           <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.35em] mb-3">
@@ -85,14 +87,14 @@ Details: ${message || "Looking for package details"}`;
             Begin Your Story
           </h1>
           <p className="text-neutral-400 text-sm sm:text-base font-light leading-relaxed">
-            Share the details of your upcoming wedding, portrait session, or brand commission. We respond with date availability and tailored packages.
+            Share the details of your upcoming wedding, portrait session, event film, or brand commission. We respond with date availability and tailored packages.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           {/* Left Studio Card */}
           <div className="lg:col-span-4">
-            <div className="p-10 bg-[#0C0C0C] border border-white/[0.08] space-y-8">
+            <div className="p-10 bg-[#0B0B0B] border border-white/[0.08] space-y-8">
               <div>
                 <h2 className="text-3xl font-light mb-1">{STUDIO_INFO.name}</h2>
                 <p className="font-editorial italic text-lg text-[#C9A86A]">
@@ -169,7 +171,7 @@ Details: ${message || "Looking for package details"}`;
 
           {/* Right Form */}
           <div className="lg:col-span-8">
-            <div className="p-8 sm:p-12 bg-[#0C0C0C] border border-white/[0.08]">
+            <div className="p-8 sm:p-12 bg-[#0B0B0B] border border-white/[0.08]">
               {submitted ? (
                 <div className="py-12 text-center space-y-6">
                   <div className="w-12 h-12 border border-[#C9A86A] text-[#C9A86A] flex items-center justify-center mx-auto text-lg">
@@ -211,7 +213,7 @@ Details: ${message || "Looking for package details"}`;
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Your name"
-                        className="w-full px-4 py-3.5 bg-[#070707] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
+                        className="w-full px-4 py-3.5 bg-[#060606] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
                       />
                     </div>
 
@@ -225,7 +227,7 @@ Details: ${message || "Looking for package details"}`;
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+91 98765 43210"
-                        className="w-full px-4 py-3.5 bg-[#070707] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
+                        className="w-full px-4 py-3.5 bg-[#060606] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
                       />
                     </div>
                   </div>
@@ -240,33 +242,39 @@ Details: ${message || "Looking for package details"}`;
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="you@example.com"
-                        className="w-full px-4 py-3.5 bg-[#070707] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
+                        className="w-full px-4 py-3.5 bg-[#060606] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
                       />
                     </div>
 
                     <div>
                       <label className="block text-[10px] uppercase tracking-[0.25em] text-neutral-400 mb-2.5">
-                        Commission Type *
+                        Service Required *
                       </label>
                       <select
                         value={shootType}
                         onChange={(e) => setShootType(e.target.value)}
-                        className="w-full px-4 py-3.5 bg-[#070707] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
+                        className="w-full px-4 py-3.5 bg-[#060606] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
                       >
-                        <option value="Weddings & Pre-Weddings">
-                          Weddings & Pre-Weddings
+                        <option value="Photography + Videography (Full Coverage)">
+                          Photography + Videography (Full Coverage)
+                        </option>
+                        <option value="Weddings & Pre-Weddings (Photography)">
+                          Weddings & Pre-Weddings (Photography)
+                        </option>
+                        <option value="Cinematic Wedding Films (Videography)">
+                          Cinematic Wedding Films (Videography)
                         </option>
                         <option value="Studio & Outdoor Portraits">
                           Studio & Outdoor Portraits
                         </option>
-                        <option value="Events & Celebrations">
-                          Events & Celebrations
+                        <option value="Events & Aftermovie Reels">
+                          Events & Aftermovie Reels
                         </option>
-                        <option value="Commercial & Brand Shoots">
-                          Commercial & Brand Shoots
+                        <option value="Commercial & Brand Media (Photo / Video)">
+                          Commercial & Brand Media (Photo / Video)
                         </option>
-                        <option value="Other / Custom Shoot">
-                          Other / Custom Shoot
+                        <option value="Other / Custom Project">
+                          Other / Custom Project
                         </option>
                       </select>
                     </div>
@@ -281,7 +289,7 @@ Details: ${message || "Looking for package details"}`;
                         type="date"
                         value={eventDate}
                         onChange={(e) => setEventDate(e.target.value)}
-                        className="w-full px-4 py-3.5 bg-[#070707] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light [color-scheme:dark]"
+                        className="w-full px-4 py-3.5 bg-[#060606] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light [color-scheme:dark]"
                       />
                     </div>
 
@@ -294,7 +302,7 @@ Details: ${message || "Looking for package details"}`;
                         value={location}
                         onChange={(e) => setLocation(e.target.value)}
                         placeholder="Event location"
-                        className="w-full px-4 py-3.5 bg-[#070707] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
+                        className="w-full px-4 py-3.5 bg-[#060606] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
                       />
                     </div>
                   </div>
@@ -307,8 +315,8 @@ Details: ${message || "Looking for package details"}`;
                       rows={4}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder="Tell us about your event schedule, number of days, or creative ideas..."
-                      className="w-full px-4 py-3.5 bg-[#070707] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
+                      placeholder="Tell us about your event schedule, number of days, or photo & video requirements..."
+                      className="w-full px-4 py-3.5 bg-[#060606] border border-white/10 focus:border-[#C9A86A] focus:outline-none text-sm text-white font-light"
                     />
                   </div>
 

@@ -34,7 +34,7 @@ export default function Footer() {
                 “{STUDIO_INFO.tagline}”
               </p>
               <p className="text-sm text-neutral-400 max-w-sm leading-relaxed font-light">
-                Fine-art weddings, editorial portraits, milestone celebrations, and commercial visuals crafted with timeless elegance since {STUDIO_INFO.established}.
+                Fine-art photography, cinematic wedding films, editorial portraits, milestone celebrations, and commercial production crafted since {STUDIO_INFO.established}.
               </p>
             </div>
 
@@ -101,7 +101,7 @@ export default function Footer() {
           <div className="border-t border-white/[0.06] mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500 tracking-wider">
             <p>© 2026 {STUDIO_INFO.name}. All rights reserved.</p>
             <p className="uppercase tracking-[0.2em] text-[10px]">
-              Crafted for Timeless Storytelling
+              Photography & Cinematic Videography
             </p>
           </div>
         </div>

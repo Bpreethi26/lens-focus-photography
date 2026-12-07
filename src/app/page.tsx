@@ -5,11 +5,11 @@ import InteractiveShowcase from "@/components/InteractiveShowcase";
 
 const MARQUEE_WORDS = [
   "Weddings & Pre-Weddings",
+  "Cinematic Wedding Films",
   "Editorial Portraits",
-  "Milestone Celebrations",
-  "Commercial & Brand",
-  "Fine Art Storytelling",
-  "Archival Color Grading",
+  "Event Aftermovies & Reels",
+  "Commercial & Brand Media",
+  "4K Aerial & Gimbal Cinema",
 ];
 
 const SERVICES_PREVIEW = [
@@ -17,25 +17,37 @@ const SERVICES_PREVIEW = [
     number: "01",
     title: "Weddings & Pre-Weddings",
     description:
-      "Intimate candid moments, sacred traditions, and cinematic couple narratives preserved with natural emotion.",
+      "Intimate candid moments, sacred traditions, and cinematic couple photography preserved with natural emotion.",
   },
   {
     number: "02",
+    title: "Cinematic Wedding Films",
+    description:
+      "Story-driven 4K wedding teasers, full traditional documentary edits, and stabilized gimbal & drone visuals.",
+  },
+  {
+    number: "03",
     title: "Editorial Portraits",
     description:
       "Sculpted studio lighting and golden-hour outdoor sessions for individuals, maternity, and families.",
   },
   {
-    number: "03",
+    number: "04",
     title: "Celebrations & Events",
     description:
       "Engagements, milestone birthdays, and live cultural gatherings documented with unobtrusive grace.",
   },
   {
-    number: "04",
-    title: "Commercial & Brand",
+    number: "05",
+    title: "Event Reels & Aftermovies",
     description:
-      "Refined product imagery, fashion lookbooks, and visual campaigns designed to elevate modern brands.",
+      "High-energy highlight films, stage coverage, and vertical social reels edited with clean sound design.",
+  },
+  {
+    number: "06",
+    title: "Commercial & Brand Media",
+    description:
+      "Refined product photography, promo videos, and lookbooks designed to elevate modern brands.",
   },
 ];
 
@@ -59,7 +71,7 @@ export default function HomePage() {
           <div className="animate-hero-1 inline-flex items-center gap-3 mb-6">
             <span className="h-[1px] w-8 bg-[#C9A86A]/70" />
             <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.38em]">
-              Est. {STUDIO_INFO.established} • Fine Art & Commercial Studio
+              Est. {STUDIO_INFO.established} • Photography & Cinema Studio
             </p>
             <span className="h-[1px] w-8 bg-[#C9A86A]/70" />
           </div>
@@ -115,9 +127,9 @@ export default function HomePage() {
       <section className="py-24 border-b border-white/[0.06]">
         <Reveal className="max-w-4xl mx-auto px-6 text-center">
           <p className="font-editorial text-2xl sm:text-4xl font-light leading-relaxed text-neutral-200">
-            We believe photographs are more than images—they are{" "}
+            We believe photographs and films are more than visuals—they are{" "}
             <span className="italic text-[#C9A86A]">heirlooms of emotion</span>,
-            crafted with intentional light, quiet observation, and timeless color.
+            crafted with intentional light, fluid motion, and timeless color.
           </p>
         </Reveal>
       </section>
@@ -129,16 +141,16 @@ export default function HomePage() {
         </Reveal>
       </section>
 
-      {/* 5. Bespoke Expertise Grid */}
+      {/* 5. Bespoke Photography & Videography Grid */}
       <section className="bg-[#0A0A0A] border-y border-white/[0.07] py-28">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <Reveal className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
             <div>
               <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.32em] mb-3">
-                What We Do
+                Photography & Videography
               </p>
               <h2 className="text-4xl sm:text-5xl font-light">
-                Tailored Photography Services
+                Tailored Visual Services
               </h2>
             </div>
             <Link
@@ -149,11 +161,11 @@ export default function HomePage() {
             </Link>
           </Reveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-t border-l border-white/[0.08]">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-white/[0.08]">
             {SERVICES_PREVIEW.map((service, idx) => (
               <Reveal
                 key={service.number}
-                delay={idx * 120}
+                delay={idx * 90}
                 className="relative p-8 sm:p-10 border-r border-b border-white/[0.08] bg-[#060606] hover:bg-[#0D0D0D] transition duration-500 group overflow-hidden"
               >
                 <span className="absolute top-0 left-0 w-full h-[2px] bg-[#C9A86A] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
@@ -186,7 +198,7 @@ export default function HomePage() {
             </span>
           </h2>
           <p className="text-neutral-400 max-w-xl mx-auto mb-12 text-sm sm:text-base font-light leading-relaxed">
-            Whether it is an intimate portrait session or a multi-day celebration, reach out to check availability and custom packages.
+            Whether you need full wedding photography and cinema, portraits, or commercial visuals, reach out to check availability and custom packages.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
             <Link

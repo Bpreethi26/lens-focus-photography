@@ -19,9 +19,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: `${STUDIO_INFO.name} | ${STUDIO_INFO.tagline}`,
+  title: `${STUDIO_INFO.name} | Photography & Cinematic Videography`,
   description:
-    "Lens Focus Photography — Creating Memories. Fine-art wedding, portrait, event, and commercial photography studio.",
+    "Lens Focus Photography — Creating Memories. Fine-art wedding, portrait, event, and commercial photography and cinematic videography studio.",
 };
 
 export default function RootLayout({

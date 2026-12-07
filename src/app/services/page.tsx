@@ -6,7 +6,7 @@ const SERVICES_LIST = [
   {
     number: "01",
     title: "Weddings & Pre-Weddings",
-    subtitle: "Full-Day Coverage & Cinematic Storytelling",
+    subtitle: "Candid & Traditional Wedding Photography",
     description:
       "From intimate engagements to grand multi-day wedding celebrations, we capture candid emotions, sacred rituals, and timeless couple portraits.",
     includes: [
@@ -18,6 +18,19 @@ const SERVICES_LIST = [
   },
   {
     number: "02",
+    title: "Cinematic Wedding Films",
+    subtitle: "4K Wedding Cinema, Teasers & Drone Coverage",
+    description:
+      "Emotion-driven wedding films edited with clean audio, licensed music, and cinema-grade color grading so you can relive every vow and celebration.",
+    includes: [
+      "3–5 minute cinematic highlight film & Instagram teaser",
+      "Full-length traditional ceremony & reception edit",
+      "Stabilized gimbal movement & 4K aerial drone shots",
+      "Synced live vows, speeches & ambient audio",
+    ],
+  },
+  {
+    number: "03",
     title: "Studio & Outdoor Portraits",
     subtitle: "Individuals, Families, Maternity & Kids",
     description:
@@ -30,9 +43,9 @@ const SERVICES_LIST = [
     ],
   },
   {
-    number: "03",
-    title: "Events & Celebrations",
-    subtitle: "Birthdays, Corporate & Stage Events",
+    number: "04",
+    title: "Celebrations & Events",
+    subtitle: "Birthdays, Corporate & Stage Photography",
     description:
       "Complete visual documentation for milestone gatherings and corporate occasions so you can stay present while we preserve every detail.",
     includes: [
@@ -43,15 +56,28 @@ const SERVICES_LIST = [
     ],
   },
   {
-    number: "04",
-    title: "Commercial & Brand Shoots",
-    subtitle: "Products, Fashion & Business Visuals",
+    number: "05",
+    title: "Event Reels & Aftermovies",
+    subtitle: "Dynamic Event Videography & Social Edits",
     description:
-      "Clean, editorial-grade imagery built to elevate your brand across websites, e-commerce catalogs, menus, and campaigns.",
+      "Fast-paced event aftermovies and vertical reels crafted to capture the energy of live performances, parties, and brand activations.",
     includes: [
-      "E-commerce & creative tabletop product photography",
+      "Multi-angle stage & crowd videography coverage",
+      "High-impact event aftermovie & highlight cuts",
+      "Vertical 9:16 reels optimized for Instagram & YouTube",
+      "Crisp audio mixing & color finishing",
+    ],
+  },
+  {
+    number: "06",
+    title: "Commercial & Brand Media",
+    subtitle: "Product Photography & Promotional Films",
+    description:
+      "Clean, editorial-grade photography and brand videos built to elevate your business across websites, e-commerce catalogs, and ad campaigns.",
+    includes: [
+      "Product photography & brand promotional videos",
       "Fashion lookbooks & model portfolio shoots",
-      "Culinary, interior, and architectural photography",
+      "Culinary, interior, and architectural visuals",
       "Commercial usage rights & web-ready exports",
     ],
   },
@@ -62,19 +88,19 @@ const PROCESS_STEPS = [
     step: "01",
     title: "Consultation",
     detail:
-      "Share your date, venue, and creative vision via our inquiry form or WhatsApp.",
+      "Share your date, venue, and whether you need photography, videography, or full combined coverage.",
   },
   {
     step: "02",
     title: "Production",
     detail:
-      "We plan lighting, timelines, and compositions, capturing your session effortlessly.",
+      "Our photo and cinema crew coordinate lighting, angles, and audio seamlessly on location.",
   },
   {
     step: "03",
     title: "Curation",
     detail:
-      "Receive your individually color-graded high-resolution gallery and custom albums.",
+      "Receive your color-graded high-resolution gallery, edited 4K films, and custom albums.",
   },
 ];
 
@@ -84,13 +110,13 @@ export default function ServicesPage() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="animate-hero-1 text-center max-w-2xl mx-auto mb-20">
           <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.35em] mb-3">
-            Commissions & Packages
+            Photography & Videography
           </p>
           <h1 className="text-5xl sm:text-6xl font-light mb-5">
-            Photography Services
+            Services & Commissions
           </h1>
           <p className="text-neutral-400 text-sm sm:text-base font-light leading-relaxed">
-            Every commission is tailored to your occasion and creative goals. Explore our specialties below or request a bespoke quote.
+            Book photography, cinematic videography, or a combined photo-and-film package tailored to your celebration or brand.
           </p>
         </div>
 
@@ -98,7 +124,7 @@ export default function ServicesPage() {
           {SERVICES_LIST.map((service, idx) => (
             <Reveal
               key={service.number}
-              delay={idx * 100}
+              delay={idx * 90}
               className="relative p-10 bg-[#0B0B0B] border border-white/[0.08] hover:border-[#C9A86A]/45 transition duration-500 flex flex-col justify-between group overflow-hidden"
             >
               <span className="absolute top-0 left-0 w-full h-[2px] bg-[#C9A86A] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />

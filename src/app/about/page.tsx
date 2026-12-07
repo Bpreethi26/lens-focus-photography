@@ -11,15 +11,15 @@ const STUDIO_VALUES = [
   },
   {
     number: "02",
-    title: "Multi-Genre Mastery",
+    title: "Stills & Motion Mastery",
     description:
-      "Equipped for multi-day weddings, sculpted studio lighting, live events, and commercial campaigns.",
+      "Equipped for multi-day weddings, cinema-grade video production, sculpted studio lighting, and commercial campaigns.",
   },
   {
     number: "03",
     title: "Archival Color Grading",
     description:
-      "Every photograph is individually finished with rich, timeless tones built to endure decades.",
+      "Every photograph and film is individually finished with rich, timeless tones built to endure decades.",
   },
 ];
 
@@ -44,7 +44,7 @@ export default function AboutPage() {
 
           <div className="animate-hero-2 lg:col-span-7">
             <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.35em] mb-4">
-              The Studio
+              Photography & Cinematography
             </p>
             <h1 className="text-5xl sm:text-6xl font-light mb-4">
               {STUDIO_INFO.name}
@@ -54,10 +54,10 @@ export default function AboutPage() {
             </p>
             <div className="space-y-5 text-neutral-300 text-sm sm:text-base font-light leading-relaxed">
               <p>
-                Founded in {STUDIO_INFO.established}, {STUDIO_INFO.name} was built on a clear philosophy: remarkable photography should preserve not merely how a moment looked, but the exact feeling of being there.
+                Founded in {STUDIO_INFO.established}, {STUDIO_INFO.name} was built on a clear philosophy: remarkable visual storytelling should preserve not merely how a moment looked, but the exact feeling of being there.
               </p>
               <p>
-                Whether documenting an emotional wedding ritual, crafting an intimate studio portrait, covering a live celebration, or shooting commercial visuals for a growing brand, we bring patience, deliberate lighting, and artistic care to every frame.
+                Combining fine-art photography with cinematic videography, we document wedding rituals, craft intimate studio portraits, record live celebrations, and produce commercial visuals for growing brands with patience and artistic care.
               </p>
             </div>
 
@@ -116,7 +116,7 @@ export default function AboutPage() {
               Visual Journal
             </p>
             <h3 className="font-editorial text-3xl font-light">
-              Follow Recent Stories on Instagram
+              Follow Recent Stories & Reels on Instagram
             </h3>
           </div>
           <div className="flex flex-wrap gap-4">
