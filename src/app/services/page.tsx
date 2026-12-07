@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { STUDIO_INFO } from "@/data/studioData";
+import Reveal from "@/components/Reveal";
 
 const SERVICES_LIST = [
   {
@@ -79,9 +80,9 @@ const PROCESS_STEPS = [
 
 export default function ServicesPage() {
   return (
-    <div className="bg-[#070707] text-[#F5F5F0] min-h-screen py-24">
+    <div className="bg-[#060606] text-[#F5F5F0] min-h-screen py-24">
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
-        <div className="text-center max-w-2xl mx-auto mb-20">
+        <div className="animate-hero-1 text-center max-w-2xl mx-auto mb-20">
           <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.35em] mb-3">
             Commissions & Packages
           </p>
@@ -94,11 +95,13 @@ export default function ServicesPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-28">
-          {SERVICES_LIST.map((service) => (
-            <div
+          {SERVICES_LIST.map((service, idx) => (
+            <Reveal
               key={service.number}
-              className="p-10 bg-[#0C0C0C] border border-white/[0.08] hover:border-[#C9A86A]/45 transition duration-500 flex flex-col justify-between"
+              delay={idx * 100}
+              className="relative p-10 bg-[#0B0B0B] border border-white/[0.08] hover:border-[#C9A86A]/45 transition duration-500 flex flex-col justify-between group overflow-hidden"
             >
+              <span className="absolute top-0 left-0 w-full h-[2px] bg-[#C9A86A] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
               <div>
                 <div className="flex items-center justify-between mb-6">
                   <span className="text-[#C9A86A] font-mono text-xs tracking-widest">
@@ -108,7 +111,9 @@ export default function ServicesPage() {
                     Bespoke Package
                   </span>
                 </div>
-                <h2 className="text-3xl font-light mb-2">{service.title}</h2>
+                <h2 className="text-3xl font-light mb-2 group-hover:text-[#C9A86A] transition">
+                  {service.title}
+                </h2>
                 <p className="text-[#C9A86A]/90 text-[11px] uppercase tracking-[0.2em] mb-5">
                   {service.subtitle}
                 </p>
@@ -140,17 +145,16 @@ export default function ServicesPage() {
                   href={`https://wa.me/${STUDIO_INFO.phoneRaw}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 py-3.5 border border-white/15 hover:border-[#C9A86A] text-neutral-300 hover:text-[#C9A86A] text-[11px] uppercase tracking-[0.22em] transition"
+                  className="btn-sweep px-6 py-3.5 border border-white/15 hover:border-[#C9A86A] text-neutral-300 hover:text-black text-[11px] uppercase tracking-[0.22em] transition"
                 >
                   WhatsApp Us
                 </a>
               </div>
-            </div>
+            </Reveal>
           ))}
         </div>
 
-        {/* Process Section */}
-        <div className="bg-[#0C0C0C] border border-white/[0.08] p-10 sm:p-16">
+        <Reveal className="bg-[#0B0B0B] border border-white/[0.08] p-10 sm:p-16">
           <div className="text-center max-w-xl mx-auto mb-14">
             <p className="text-[#C9A86A] text-[11px] uppercase tracking-[0.32em] mb-3">
               The Experience
@@ -175,7 +179,7 @@ export default function ServicesPage() {
               </div>
             ))}
           </div>
-        </div>
+        </Reveal>
       </div>
     </div>
   );

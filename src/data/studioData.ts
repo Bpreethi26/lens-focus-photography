@@ -14,7 +14,7 @@ export const STUDIO_INFO = {
 export const HERO_IMAGE = "/images/hero.jpg";
 
 // Photo 2 on Home Page: Single Editorial Showcase Frame
-export const HOME_SIGNATURE_IMAGE = "/images/hero.jpg";
+export const HOME_SIGNATURE_IMAGE = "/images/portrait-1.jpg";
 
 // About Page Studio / Photographer Photo
 export const ABOUT_IMAGE = "/images/profile-1.jpg";
@@ -26,7 +26,7 @@ export type PhotoItem = {
   category: "Weddings" | "Portraits" | "Events" | "Commercial";
 };
 
-// Portfolio Page Gallery (All Studio Photos)
+// Portfolio Page Gallery (All 14 Gallery Photos)
 export const PORTFOLIO_PHOTOS: PhotoItem[] = [
   {
     id: 1,
@@ -43,13 +43,13 @@ export const PORTFOLIO_PHOTOS: PhotoItem[] = [
   {
     id: 3,
     src: "/images/event-1.jpg",
-    title: "Celebration & Event",
+    title: "Celebration & Event I",
     category: "Events",
   },
   {
     id: 4,
     src: "/images/commercial-1.jpg",
-    title: "Commercial Shoot",
+    title: "Commercial Shoot I",
     category: "Commercial",
   },
   {
@@ -60,14 +60,56 @@ export const PORTFOLIO_PHOTOS: PhotoItem[] = [
   },
   {
     id: 6,
-    src: "/images/portrait-2.jpg",
-    title: "Studio Portrait II",
-    category: "Portraits",
+    src: "/images/event-2.jpg",
+    title: "Celebration & Event II",
+    category: "Events",
   },
   {
     id: 7,
+    src: "/images/commercial-2.jpg",
+    title: "Commercial Shoot II",
+    category: "Commercial",
+  },
+  {
+    id: 8,
     src: "/images/wedding-3.jpg",
     title: "Wedding Story III",
+    category: "Weddings",
+  },
+  {
+    id: 9,
+    src: "/images/event-3.jpg",
+    title: "Celebration & Event III",
+    category: "Events",
+  },
+  {
+    id: 10,
+    src: "/images/wedding-4.jpg",
+    title: "Wedding Story IV",
+    category: "Weddings",
+  },
+  {
+    id: 11,
+    src: "/images/event-4.jpg",
+    title: "Celebration & Event IV",
+    category: "Events",
+  },
+  {
+    id: 12,
+    src: "/images/wedding-5.jpg",
+    title: "Wedding Story V",
+    category: "Weddings",
+  },
+  {
+    id: 13,
+    src: "/images/event-5.jpg",
+    title: "Celebration & Event V",
+    category: "Events",
+  },
+  {
+    id: 14,
+    src: "/images/wedding-6.jpg",
+    title: "Wedding Story VI",
     category: "Weddings",
   },
 ];

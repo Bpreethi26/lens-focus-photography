@@ -6,9 +6,10 @@
   }
 
   body {
-    background-color: #070707;
+    background-color: #060606;
     color: #F5F5F0;
     font-family: var(--font-sans), system-ui, sans-serif;
+    overflow-x: hidden;
   }
 
   h1,
@@ -18,28 +19,115 @@
   }
 }
 
+/* Smooth Hero Background Drift */
 @keyframes slowZoom {
   0% {
-    transform: scale(1);
+    transform: scale(1) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.08);
+    transform: scale(1.1) translate3d(-1%, -1%, 0);
   }
 }
 
 .animate-slow-zoom {
-  animation: slowZoom 20s ease-in-out infinite alternate;
+  animation: slowZoom 22s ease-in-out infinite alternate;
 }
 
-/* Custom sleek dark scrollbar */
+/* Hero Staggered Entrance */
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-1 {
+  animation: heroFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+.animate-hero-2 {
+  animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
+}
+.animate-hero-3 {
+  animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+}
+.animate-hero-4 {
+  animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+}
+
+/* Infinite Horizontal Marquee */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle Ambient Glow Float */
+@keyframes ambientFloat {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(-18px) scale(1.06);
+    opacity: 0.55;
+  }
+}
+
+.animate-ambient {
+  animation: ambientFloat 9s ease-in-out infinite;
+}
+
+/* Sweeping Gold Fill Button Effect */
+.btn-sweep {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-sweep::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #C9A86A;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+}
+
+.btn-sweep:hover::before {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Custom Sleek Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #070707;
+  background: #060606;
 }
 ::-webkit-scrollbar-thumb {
   background: #262626;
+  border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #C9A86A;
